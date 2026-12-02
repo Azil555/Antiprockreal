@@ -1,13 +1,13 @@
 Item,Description,Quantity,Per-Part Unit Price,Actual Item Price,URL
 "Raspberry Pi Zero 2 W","Основная плата микроконтроллера",1,52.60,52.60,https://m.olx.kz/402896163/
 "microSD Card 32–64 GB, Class 10","Storage for Raspberry Pi OS",1,9,9,https://l.kaspi.kz/shop/GiuZkbk4DhLdab3?sessionId=92f03bcc-4c00-4346-9d9e-78599b3354831796219582
-"5V 3A USB Power Supply","Power adapter for the system",1,2.31,2.31,https://ozon.kz/t/MnMnmDs
-"USB OTG Cable/Adapter","For USB peripherals connection",1,1.39,1.39,https://ozon.kz/t/D4D4gTx
-"Raspberry Pi Camera Module 3 (or v2)","Camera sensor module",1,97.03,97.03,https://ozon.kz/t/OyOuq8R
-"Camera Ribbon Cable (22-pin to 15-pin)","Adapter cable for Zero to Camera 3",1,5.43,5.43,https://ozon.kz/t/gmg5zG3
-"Pan-Tilt Bracket for 2x SG90","Plastic bracket for servo motors",1,5.07,5.07,https://ozon.kz/t/AxAYgaZ
+"5V 3A USB Power Supply","Power adapter for the system",1,2.20,2.20,https://kaspi.kz/shop/p/perehodnik-saffi-usb-3-0-m-usb-typec-m-micro-usb-2-0-m-usb-type-a-m-lightning-lightning-f-lightning-m-0-1-m-sk-034-chernyi-135438695/?c=750000000
+"USB OTG Cable/Adapter","For USB peripherals connection",1,2.20,2.20,https://kaspi.kz/shop/p/perehodnik-ygaponz-usb-3-0-a---usb-type-c-otg-152760717/?c=750000000
+"Raspberry Pi Camera Module 3 (or v2)","Camera sensor module",1,50.50,50.50,https://kaspi.kz/shop/p/modul-kamery-raspberry-pi-camera-module-v2-8mp-167201943/?c=750000000
+"Camera Ribbon Cable (22-pin to 15-pin)","Adapter cable for Zero to Camera 3",1,4.20,4.20,https://kaspi.kz/shop/p/kabel-22-pin---15-pin-csi-0-5-m-30481977-654538190-180094437/?c=117020100
 "Servo-drive bracket","997 ₸ (~$2.25)",1,2.25,2.25,https://l.kaspi.kz/shop/2BjSH5pMF19XSqF?sessionId=92f03bcc-4c00-4346-9d9e-78599b3354831795063853
-"SG90 Servo Motor (9g) × 2","1075 ₸ each (~$2.42 each)",2,2.42,4.84,https://l.kaspi.kz/shop/4TDx6pxv5Wy5XBG?sessionId=92f03bcc-4c00-4346-9d9e-78599b3354831795063853
+"SG90 Servo Motor (9g) × 2","1075 ₸ each (~$2.42 each)",2,1.50,3,https://kaspi.kz/shop/p/servoprivod-arduparts-kz-sg90-9g-180-1095--131311240/
+"Адаптер Ugreen USB Type-C на microUSB B 50590","servo drive power supply",1,1.9,1.9,https://kaspi.kz/shop/p/perehodnik-ugreen-usb-type-c---microusb-b-50590-106825790/
 "Red LED 5 mm","Indicator light",1,1.44,1.44,https://ozon.kz/t/LCLCLBN
 "220 Ohm Resistor, 0.25W","Resistor for LED",1,1.98,1.98,https://ozon.kz/t/EIEB0xE
 "Active Buzzer 3.3V/5V","Audible alert component",1,1.29,1.29,https://ozon.kz/t/7G7Ev9Z
