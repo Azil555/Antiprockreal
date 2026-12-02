@@ -2,7 +2,7 @@
 
 A desk-mounted camera stand and mobile app that helps you stay focused during study and work sessions by monitoring movement, tracking study vs. distracting apps, and sending visual/sound alerts over Wi-Fi.
 
-![Focus timer and camera status screen](<img src="images/WhatsApp Image 2026-12-02 at 19.19.01.jpeg" width="400">)
+![Focus timer and camera status screen](images/WhatsApp Image 2026-12-02 at 19.19.01.jpeg)
 
 ## What It Does
 
