@@ -2,7 +2,7 @@
 
 A desk-mounted camera stand and mobile app that helps you stay focused during study and work sessions by monitoring movement, tracking study vs. distracting apps, and sending visual/sound alerts over Wi-Fi.
 
-![Focus timer and camera status screen](images/WhatsApp Image 2026-12-02 at 19.19.01.jpeg)
+<img src="images/WhatsApp Image 2026-12-02 at 19.19.01 (1).jpeg" width="500" alt="Focus timer and camera status screen">
 
 ## What It Does
 
@@ -38,13 +38,15 @@ Focus directly affects how fast and well you learn and finish tasks without abru
 
 ### Hardware & App Gallery
 
-![3D model of the camera enclosure in Onshape](assets/cad-enclosure.jpg)
-![Internal layout of the camera and electronics inside the housing](assets/cad-internal-assembly.jpg)
-![Exploded/side view of the enclosure and hardware assembly](assets/cad-exploded-view.jpg)
-![KiCad schematic for Raspberry Pi Zero 2 W, servos, buzzer, and LED](assets/kicad-schematic.jpg)
-![KiCad PCB layout](assets/pcb-layout.jpg)
-![Device pairing screen in the mobile app](assets/app-device-setup.jpg)
-![Study and distracting apps selection screen](assets/app-apps-filter.jpg)
+<!-- Подставь нужные имена файлов из images/ и удали <!-- и -->, когда проверишь остальные фото:
+<img src="images/WhatsApp Image 2026-12-02 at 19.18.55 (1).jpeg" width="450" alt="3D model of the camera enclosure in Onshape">
+<img src="images/WhatsApp Image 2026-12-02 at 19.18.55.jpeg" width="450" alt="Internal layout of the camera and electronics inside the housing">
+<img src="images/WhatsApp Image 2026-12-02 at 19.18.56.jpeg" width="450" alt="Exploded/side view of the enclosure and hardware assembly">
+<img src="images/WhatsApp Image 2026-12-02 at 19.18.57 (1).jpeg" width="450" alt="KiCad schematic for Raspberry Pi Zero 2 W, servos, buzzer, and LED">
+<img src="images/WhatsApp Image 2026-12-02 at 19.18.57.jpeg" width="450" alt="KiCad PCB layout">
+<img src="images/WhatsApp Image 2026-12-02 at 19.19.00.jpeg" width="450" alt="Device pairing screen in the mobile app">
+<img src="images/WhatsApp Image 2026-12-02 at 19.19.01.jpeg" width="450" alt="Study and distracting apps selection screen">
+-->
 
 ### Challenges & Teamwork
 
@@ -59,24 +61,3 @@ At first, it was difficult to figure out 3D modeling, schematic design, and PCB 
    cd <YOUR_REPO_FOLDER>
    flutter pub get
    flutter run
-   ```
-   Sign in to your account, configure your timer, and mark which apps are study or distracting.
-
-2. **Set up the camera unit:**
-   Assemble the hardware on the Raspberry Pi Zero 2 W (camera module, 2× SG90 servos, red LED, active piezo buzzer with `2N2222` transistor, custom PCB, and 3D-printed tripod enclosure), connect it to Wi-Fi, and start the Python firmware:
-   ```sh
-   python3 main.py
-   ```
-   *(Replace `main.py` with your actual script name if different.)*
-
-3. **Connect and start a session:**
-   In the app under **My Device** (*Моё устройство*), enter the device's IP address, port, Device ID, and PIN code over Wi-Fi, place the tripod in front of the student, and start the timer.
-
-## AI Usage Disclosure
-
-We used AI to:
-- Translate texts into English, including texts added to our project journal.
-- Break down project steps and decide where to start and what to do next.
-- Implement specific code snippets and functions we hadn't used before.
-- Navigate KiCad and Onshape and occasionally fix errors in the electrical schematic.
--
