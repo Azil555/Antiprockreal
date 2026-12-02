@@ -34,7 +34,8 @@ Focus directly affects how fast and well you learn and finish tasks without abru
 
 - **Hardware & PCB:** We designed the schematic (`circuit_kicad.kicad_sch`) and PCB layout for the Raspberry Pi Zero 2 W, connected two SG90 servos for pan (~180°) and tilt, and controlled the red LED and active piezo buzzer through a `2N2222` transistor.
 - **3D Enclosure:** We modeled the housing and mounting parts in Onshape for a tripod setup and checked how the camera and board fit inside.
-- **Key trade-offs:** We removed the screen and distance sensor because they weren't needed, and we avoided running AI processing directly on the device so the board wouldn't get overloaded.
+- **Key trade-offs:** We removed the screen and distance sensor because they weren't needed, and we avoided running AI processing directly on the device so the board wouldn't get overloaded
+https://cad.onshape.com/documents/e7f7fb40aa73f4ca7c0d52a2/w/e3bbc74f22c64ef2dbaeef9b/e/ab6f494ce1c886f40b0f67b1?renderMode=0&uiState=6b105d69a88e4fc57973b2af
 
 ### Hardware & App Gallery
 
