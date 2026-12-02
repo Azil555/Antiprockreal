@@ -38,7 +38,6 @@ Focus directly affects how fast and well you learn and finish tasks without abru
 
 ### Hardware & App Gallery
 
-<!-- Подставь нужные имена файлов из images/ и удали <!-- и -->, когда проверишь остальные фото:
 <img src="images/WhatsApp Image 2026-12-02 at 19.18.55 (1).jpeg" width="450" alt="3D model of the camera enclosure in Onshape">
 <img src="images/WhatsApp Image 2026-12-02 at 19.18.55.jpeg" width="450" alt="Internal layout of the camera and electronics inside the housing">
 <img src="images/WhatsApp Image 2026-12-02 at 19.18.56.jpeg" width="450" alt="Exploded/side view of the enclosure and hardware assembly">
@@ -46,7 +45,6 @@ Focus directly affects how fast and well you learn and finish tasks without abru
 <img src="images/WhatsApp Image 2026-12-02 at 19.18.57.jpeg" width="450" alt="KiCad PCB layout">
 <img src="images/WhatsApp Image 2026-12-02 at 19.19.00.jpeg" width="450" alt="Device pairing screen in the mobile app">
 <img src="images/WhatsApp Image 2026-12-02 at 19.19.01.jpeg" width="450" alt="Study and distracting apps selection screen">
--->
 
 ### Challenges & Teamwork
 
@@ -61,3 +59,4 @@ At first, it was difficult to figure out 3D modeling, schematic design, and PCB 
    cd <YOUR_REPO_FOLDER>
    flutter pub get
    flutter run
+
